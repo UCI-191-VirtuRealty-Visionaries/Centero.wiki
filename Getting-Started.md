@@ -17,7 +17,7 @@ Building the Flutter frontend on Windows will launch a warning about "installing
 
 Once these dependencies are installed, you will be able to run the project using the scripts found in `/scripts/`.
 
-- `/scripts/serve-backend-local.bat` This command will launch the backend in local emulator mode to allow quick development iterations.
-- `/scripts/serve-frontend-local.bat` This command will launch the Flutter application in a web browser for quick testing during development.
+1. `/scripts/serve-backend-local.bat` This command will launch the backend in local emulator mode to allow quick development iterations.
+1. `/scripts/serve-frontend-local.bat` This command will launch the Flutter application in a web browser for quick testing during development.
 
 Keep in mind that you will need **two** separate terminal windows since the frontend and backend are separate processes.
