@@ -4,10 +4,10 @@
 
 The Centero application uses Flutter for its frontend and Firebase for its backend. To build and run the full project locally, begin by installing these tools. We recommend using VSCode's integrated environment with extensions.
 
-- Install **Flutter** for Web ([Windows](https://docs.flutter.dev/get-started/install/windows/web), [MacOS](https://docs.flutter.dev/get-started/install/macos/web), [Linux](https://docs.flutter.dev/get-started/install/linux)). You do not need Android studio to build this project.
-- Install **Node.js** ([Node.js Downloads](https://nodejs.org/en/download)).
-- Install **Firebase** (`npm install -g firebase-tools`). Your Google account is your credentials for accessing Firebase.
-- Install **Flutterfire** ([Flutter + Firebase Setup](https://firebase.google.com/docs/flutter/setup?platform=web)). Do **not** run `flutterfire configure` as the necessary dependencies are already configured.
+1. Install **Flutter** for Web ([Windows](https://docs.flutter.dev/get-started/install/windows/web), [MacOS](https://docs.flutter.dev/get-started/install/macos/web), [Linux](https://docs.flutter.dev/get-started/install/linux)). You do not need Android studio to build this project.
+1. Install **Node.js** ([Node.js Downloads](https://nodejs.org/en/download)).
+1. Install **Firebase** (`npm install -g firebase-tools`). Your Google account is your credentials for accessing Firebase.
+1. Install **Flutterfire** ([Flutter + Firebase Setup](https://firebase.google.com/docs/flutter/setup?platform=web)). Do **not** run `flutterfire configure` as the necessary dependencies are already configured.
 
 You will need to **restart** your terminal and VSCode between each step to allow the editor to access the newly-added tools. This is because newly-added tools to your path are not available until the environment is reloaded.
 
