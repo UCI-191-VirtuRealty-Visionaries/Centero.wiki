@@ -1,0 +1,23 @@
+# Getting Started
+
+## Prerequisites
+
+The Centero application uses Flutter for its frontend and Firebase for its backend. To build and run the full project locally, begin by installing these tools. We recommend using VSCode's integrated environment with extensions.
+
+- Install **Flutter** for Web ([Windows](https://docs.flutter.dev/get-started/install/windows/web), [MacOS](https://docs.flutter.dev/get-started/install/macos/web), [Linux](https://docs.flutter.dev/get-started/install/linux)). You do not need Android studio to build this project.
+- Install **Node.js** ([Node.js Downloads](https://nodejs.org/en/download)).
+- Install **Firebase** (`npm install -g firebase-tools`). Your Google account is your credentials for accessing Firebase.
+- Install **Flutterfire** ([Flutter + Firebase Setup](https://firebase.google.com/docs/flutter/setup?platform=web)). Do **not** run `flutterfire configure` as the necessary dependencies are already configured.
+
+You will need to **restart** your terminal and VSCode between each step to allow the editor to access the newly-added tools. This is because newly-added tools to your path are not available until the environment is reloaded.
+
+Building the Flutter frontend on Windows will launch a warning about "installing loose files". You can use `Windows + R` with the path `ms-settings:developers` to temporarily allow Flutter to build the project. Do **not** leave this option enabled since it is a large security vulnerability.
+
+## Running the Software
+
+Once these dependencies are installed, you will be able to run the project using the scripts found in `/scripts/`.
+
+- `/scripts/serve-backend-local.bat` This command will launch the backend in local emulator mode to allow quick development iterations.
+- `/scripts/serve-frontend-local.bat` This command will launch the Flutter application in a web browser for quick testing during development.
+
+Keep in mind that you will need **two** separate terminal windows since the frontend and backend are separate processes.
