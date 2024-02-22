@@ -6,7 +6,7 @@ The Centero application uses Flutter for its frontend and Firebase for its backe
 
 1. **Install Flutter for Web ([Windows](https://docs.flutter.dev/get-started/install/windows/web), [MacOS](https://docs.flutter.dev/get-started/install/macos/web), [Linux](https://docs.flutter.dev/get-started/install/linux))**
 \
-It is critical to install the Flutter libraries into a folder **outside** of the project (like `C:\Developer\Flutter`). You do not need Android studio to build this project. When prompted, accept the VSCode popup to "Add Flutter to your Path for external terminals".
+It is critical to install the Flutter libraries into a folder **outside** of the project (like `C:\Developer\Flutter`). You do not need Android studio to build this project. When prompted, accept the VSCode pop-up to "Add Flutter to your Path for external terminals".
 \
 See footnotes [1,2,3,4].
 
