@@ -28,8 +28,8 @@ See footnotes [1,4].
 
 1. You will need to **restart** your terminal and VSCode between each step to allow the editor to access the newly-added tools. This is because newly-added tools to your path are not available until the environment is reloaded.
 2. **Ignore** VSCode prompts to run `dart fix`. The bug-fixing utility should not be run before all libraries are installed.
-3. Building the Flutter frontend on Windows will launch a warning about "installing loose files". You can use `Windows + R` with the path `ms-settings:developers` to temporarily allow Flutter to build the project. Do **not** leave this option enabled since it is a large security vulnerability.
-4. Edit your system's path variable by typing `Windows Key`, searching for `env`, then clicking the `Environment Variables` button in the pop-up menu. Edit the User `PATH` variable by selecting the option in the list, selecting edit, then pasting new folder paths to the end of the list.
+3. Building the Flutter frontend on Windows will launch a **warning** about "installing loose files". You can use `Windows + R` with the path `ms-settings:developers` to temporarily allow Flutter to build the project. Do **not** leave this option enabled since it is a large security vulnerability.
+4. Edit your user's **path** variable by typing `Windows Key`, searching for `env`, then clicking the `Environment Variables` button in the pop-up menu. Edit the User `Path` variable by selecting the option in the list, selecting edit, then pasting new folder paths to the end of the list.
 
 ## Running the Software
 
