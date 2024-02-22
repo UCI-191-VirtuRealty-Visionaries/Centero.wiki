@@ -4,7 +4,7 @@
 
 The Centero application uses Flutter for its frontend and Firebase for its backend. To build and run the full project locally, begin by installing these tools. We recommend using VSCode's integrated environment with extensions.
 
-1. Install **Flutter** for Web ([Windows](https://docs.flutter.dev/get-started/install/windows/web), [MacOS](https://docs.flutter.dev/get-started/install/macos/web), [Linux](https://docs.flutter.dev/get-started/install/linux)). You do not need Android studio to build this project.
+1. Install **Flutter** for Web ([Windows](https://docs.flutter.dev/get-started/install/windows/web), [MacOS](https://docs.flutter.dev/get-started/install/macos/web), [Linux](https://docs.flutter.dev/get-started/install/linux)). It is critical to install the Flutter dependency into a folder **outside** of the project (like `C:\Developer\Flutter`). You do not need Android studio to build this project.
 1. Install **Node.js** ([Node.js Downloads](https://nodejs.org/en/download)).
 1. Install **Firebase** (`npm install -g firebase-tools`). Your Google account is your credentials for accessing Firebase.
 1. Install **Flutterfire** ([Flutter + Firebase Setup](https://firebase.google.com/docs/flutter/setup?platform=web)). Do **not** run `flutterfire configure` as the necessary dependencies are already configured.
