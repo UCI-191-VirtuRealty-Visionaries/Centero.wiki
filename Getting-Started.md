@@ -11,6 +11,8 @@ The Centero application uses Flutter for its frontend and Firebase for its backe
 
 You will need to **restart** your terminal and VSCode between each step to allow the editor to access the newly-added tools. This is because newly-added tools to your path are not available until the environment is reloaded.
 
+Any VSCode warnings about running `dart fix` can be safely ignored.
+
 Building the Flutter frontend on Windows will launch a warning about "installing loose files". You can use `Windows + R` with the path `ms-settings:developers` to temporarily allow Flutter to build the project. Do **not** leave this option enabled since it is a large security vulnerability.
 
 ## Running the Software
