@@ -35,7 +35,29 @@ See footnotes [1,4].
 
 Once these dependencies are installed, you will be able to run the project using the scripts found in `/scripts/`.
 
-1. `/scripts/serve-backend-local.bat` This command will launch the backend in local emulator mode to allow quick development iterations.
-1. `/scripts/serve-frontend-local.bat` This command will launch the Flutter application in a web browser for quick testing during development.
+First, begin by installing the required dependencies.
+
+1. **`/scripts/initialize-first-time.bat`** \
+This command will install the libraries for both the backend and frontend. \
+See footnotes [1,2].
+
+Once the script runs to completion, you will be able to run the code.
+
+1. **`/scripts/serve-backend-local.bat`** \
+This command will launch the backend in local emulator mode to allow quick development iterations. \
+See footnotes [1,2,3].
+
+1. **`/scripts/serve-frontend-local.bat`** \
+This command will launch the Flutter application in a web browser for quick testing during development. \
+See footnotes [1,2].
 
 Keep in mind that you will need **two** separate terminal windows since the frontend and backend are separate processes.
+
+#### Footnotes
+
+1. There are two ways to run scripts. The simple way is to open the `/scripts/` folder in a normal File Explorer window and run the scripts similar to a normal application. \
+The more flexible way is to run them through the the VSCode Terminal window. The scripts assume that they have been run from the `/scripts/` folder, so you will need to first run `cd scripts` to move into the `/scripts/` folder before running the desired script using `./<script-name>.bat`.
+
+2. It is recommended to use PowerShell instead of the legacy Command Prompt terminal. You can open a PowerShell window by searching for the application `powershell`. In VSCode, you can open a new PowerShell window by locating the '+' icon in the Terminal panel and using the dropdown to select 'PowerShell'. If your terminal window throws an error about not being able to find a script, try switching to PowerShell.
+
+3. The Firebase Authentication emulator will open an additional terminal window running Java. When shutting down the backend, be sure to close this window as well.
