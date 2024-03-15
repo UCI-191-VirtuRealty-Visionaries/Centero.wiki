@@ -49,7 +49,7 @@ See footnotes [1,2,3].
 
 1. **`/scripts/serve-frontend-local.bat`** \
 This command will launch the Flutter application in a web browser for quick testing during development. \
-See footnotes [1,2].
+See footnotes [1,2,4].
 
 Keep in mind that you will need **two** separate terminal windows since the frontend and backend are separate processes.
 
@@ -61,3 +61,5 @@ The more flexible way is to run them through the the VSCode Terminal window. The
 2. It is recommended to use PowerShell instead of the legacy Command Prompt terminal. You can open a PowerShell window by searching for the application `powershell`. In VSCode, you can open a new PowerShell window by locating the '+' icon in the Terminal panel and using the dropdown to select 'PowerShell'. If your terminal window throws an error about not being able to find a script, try switching to PowerShell.
 
 3. The Firebase Authentication emulator will open an additional terminal window running Java. When shutting down the backend, be sure to close this window as well.
+
+4. If you encounter a JSONObject error when running the frontend, try running `flutter pub upgrade`.
