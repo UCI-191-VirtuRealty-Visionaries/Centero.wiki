@@ -43,12 +43,12 @@ See footnotes [1,2].
 
 Once the script runs to completion, you will be able to run the code.
 
-1. **`/scripts/serve-backend-local.bat`** \
+1. **`/scripts/emulate-backend.bat`** \
 This command will launch the backend in local emulator mode to allow quick development iterations. \
 See footnotes [1,2,3].
 
-1. **`/scripts/serve-frontend-local.bat`** \
-This command will launch the Flutter application in a web browser for quick testing during development. \
+1. **`/scripts/emulate-frontend.bat`** \
+This command will launch the Flutter application in a web browser for rapid iteration during development and connect it to the local emulation of the backend. \
 See footnotes [1,2,4].
 
 Keep in mind that you will need **two** separate terminal windows since the frontend and backend are separate processes.
